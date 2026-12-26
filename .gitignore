@@ -1,0 +1,21 @@
+# Môi trường ảo Python (~2 GB — cài lại bằng requirements.txt, không đẩy lên GitHub vì vượt giới hạn 100MB/tệp)
+venv/
+
+# Cơ sở dữ liệu & tệp cấu hình bí mật cục bộ (dùng .env.example làm mẫu)
+.env
+.webui_secret_key
+data/open-webui/
+data/backups/
+data/pending_direct_replies.json
+data/pending_template_sessions.json
+data/preview_render_state.json
+data/sync_state.json
+
+# Tệp tạm Python & khóa tạm Microsoft Word
+**/__pycache__/
+*.py[cod]
+~$*.docx
+~$*.doc
+~$*.xlsx
+.DS_Store
+Thumbs.db
